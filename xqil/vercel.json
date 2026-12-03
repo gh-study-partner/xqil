@@ -1,4 +1,0 @@
-{
-  "rewrites": [{ "source": "/api/:path*", "destination": "/api/index?path=:path*" }],
-  "crons": [{ "path": "/api/cron/payouts", "schedule": "0 6 * * *" }]
-}
